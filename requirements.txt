@@ -7,3 +7,5 @@ redis
 pydantic-settings
 pytest
 httpx
+celery
+strawberry-graphql[fastapi]
