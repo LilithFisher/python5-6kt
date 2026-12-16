@@ -1,4 +1,3 @@
-import app
 from fastapi import FastAPI
 from celery.result import AsyncResult
 from celery_app import celery_app, process_long_operation
